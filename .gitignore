@@ -25,3 +25,5 @@ Thumbs.db
 
 # Secrets
 *.env
+
+/__pycache__
