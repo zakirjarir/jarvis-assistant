@@ -1,0 +1,49 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey", "good morning"],
+      "responses": ["Hello!", "Hi there!", "Hey!"]
+    },
+    {
+      "tag": "youtube",
+      "patterns": ["open youtube", "youtube kholo", "play video on youtube"],
+      "responses": ["Opening YouTube..."]
+    },
+    {
+      "tag": "time",
+      "patterns": ["time", "what time is it", "current time"],
+      "responses": ["It's 3 PM"]
+    },
+    {
+      "tag": "shutdown",
+      "patterns": ["shutdown pc", "turn off computer", "power off my pc", "shut down"],
+      "responses": ["Shutting down your PC..."]
+    },
+    {
+      "tag": "restart",
+      "patterns": ["restart pc", "reboot computer", "restart my pc"],
+      "responses": ["Restarting your PC..."]
+    },
+    {
+      "tag": "sleep",
+      "patterns": ["sleep pc", "hibernate pc", "put computer to sleep"],
+      "responses": ["Putting PC to sleep..."]
+    },
+    {
+      "tag": "open_app",
+      "patterns": ["open notepad", "open chrome", "open vs code", "launch application"],
+      "responses": ["Opening the application..."]
+    },
+    {
+      "tag": "fill_form",
+      "patterns": ["fill input", "type this for me", "auto type", "enter data"],
+      "responses": ["Filling the input automatically..."]
+    },
+    {
+      "tag": "close_app",
+      "patterns": ["close notepad", "close chrome", "exit application"],
+      "responses": ["Closing the application..."]
+    }
+  ]
+}

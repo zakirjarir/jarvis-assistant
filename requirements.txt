@@ -1,0 +1,6 @@
+pyttsx3
+speechrecognition
+scikit-learn
+joblib
+requests
+edge-tts
